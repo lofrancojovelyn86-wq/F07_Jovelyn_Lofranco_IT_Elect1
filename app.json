@@ -1,7 +1,12 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "Project_IT_Elect",
     "slug": "Project_IT_Elect",
+=======
+    "name": "MidAct1",
+    "slug": "MidAct1",
+>>>>>>> 46535a9 (Final commit MidAct1)
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
